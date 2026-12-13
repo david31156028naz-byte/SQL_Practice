@@ -40,10 +40,8 @@ A lo largo de este repositorio se ponen a prueba distintas competencias clave de
 
 ```text
 SQL_Practice/
-├── 📁 01-fundamentos/          # Consultas básicas, filtros y ordenamiento
-├── 📁 02-agregaciones/         # Agrupaciones, métricas y condiciones con HAVING
-├── 📁 03-joins-relaciones/     # Unión de múltiples tablas y modelado relacional
-├── 📁 04-subconsultas-ctes/    # Lógica modular y consultas anidadas
-├── 📁 05-window-functions/     # Análisis avanzado sobre particiones de datos
-├── 📁 datasets-y-esquemas/     # Scripts DDL/DML para crear e insertar datos de prueba
+├── mis_consultas.sql/          # Consultas básicas, filtros y ordenamiento
+├── seccion_1_de_SQL.sql/        # Código de ejemplo donde se establecen sus usos
+├── seccion_2_de_SQL_practicas.sql/    # practicas con códigos nuevos mas los códigos vistos 
+├── Teoria_SQL_lovable.sql # Teoría de operaciones con SQL para practicar
 └── 📄 README.md                # Documentación principal del proyecto
